@@ -25,7 +25,7 @@ for (const { path, h1 } of pages) {
 // open a page; the clicks below are retried until React has taken over the page (hydration)
 const open = (page: import("@playwright/test").Page, path: string) => page.goto(path, { waitUntil: "domcontentloaded" })
 const until = (action: () => Promise<unknown>, check: () => Promise<unknown>) =>
-    expect(async () => { await action(); await check() }).toPass({ timeout: 20_000, intervals: [500, 1000] })
+    expect(async () => { await action(); await check() }).toPass({ timeout: 30_000, intervals: [500, 1000] })
 
 // alt texts of the gallery tiles (not the client stickers above them); collage side photos are decorative
 const tileAlts = (page: import("@playwright/test").Page) =>

@@ -1846,5 +1846,201 @@
   "client": "Godac",
   "w": 1600,
   "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/el-jardin-1.webp",
+  "cat": "autoutilitare",
+  "client": "El Jardin",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-1.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-2.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-3.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/absolut-1.webp",
+  "cat": "autoturisme",
+  "client": "Mercedes-Benz 10 ani Absolut",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/absolut-2.webp",
+  "cat": "autoturisme",
+  "client": "Mercedes-Benz 10 ani Absolut",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/absolut-3.webp",
+  "cat": "autoturisme",
+  "client": "Mercedes-Benz 10 ani Absolut",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hello-holidays-1.webp",
+  "cat": "autoturisme",
+  "client": "Hello Holidays",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hello-holidays-2.webp",
+  "cat": "autoturisme",
+  "client": "Hello Holidays",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hello-holidays-3.webp",
+  "cat": "autoturisme",
+  "client": "Hello Holidays",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/winterhalter-1.webp",
+  "cat": "autoutilitare",
+  "client": "Winterhalter",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/winterhalter-2.webp",
+  "cat": "autoutilitare",
+  "client": "Winterhalter",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/winterhalter-3.webp",
+  "cat": "autoutilitare",
+  "client": "Winterhalter",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/winterhalter-4.webp",
+  "cat": "autoutilitare",
+  "client": "Winterhalter",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/heiko-1.webp",
+  "cat": "autoutilitare",
+  "client": "Heiko",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/heiko-2.webp",
+  "cat": "autoutilitare",
+  "client": "Heiko",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/heiko-3.webp",
+  "cat": "autoutilitare",
+  "client": "Heiko",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/heiko-4.webp",
+  "cat": "autoutilitare",
+  "client": "Heiko",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/colorful-hr-1.webp",
+  "cat": "autoturisme",
+  "client": "Colorful.hr",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/colorful-hr-2.webp",
+  "cat": "autoturisme",
+  "client": "Colorful.hr",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/colorful-hr-3.webp",
+  "cat": "autoturisme",
+  "client": "Colorful.hr",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/colorful-hr-4.webp",
+  "cat": "autoturisme",
+  "client": "Colorful.hr",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/vaillant-1.webp",
+  "cat": "autoturisme",
+  "client": "Vaillant",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/stickere/snowboard-1.webp",
+  "cat": "stickere",
+  "client": "Snowboard-uri personalizate",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/stickere/snowboard-2.webp",
+  "cat": "stickere",
+  "client": "Snowboard-uri personalizate",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "src": "/lucrari/stickere/snowboard-3.webp",
+  "cat": "stickere",
+  "client": "Snowboard-uri personalizate",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/elegant-catering-3.webp",
+  "cat": "autoutilitare",
+  "client": "Elegant Catering",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/elegant-catering-4.webp",
+  "cat": "autoutilitare",
+  "client": "Elegant Catering",
+  "w": 1600,
+  "h": 1200
  }
 ]
