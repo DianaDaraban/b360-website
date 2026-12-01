@@ -1,5 +1,53 @@
 [
  {
+  "slug": "garda-de-onoare",
+  "title": "Jandarmeria Română – autocar Garda de Onoare, colantare în tricolor",
+  "client": "Jandarmeria Română",
+  "cat": "autocare",
+  "photos": [
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/1.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/2.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/3.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/4.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/5.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/6.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/7.webp",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "src": "/lucrari/proiecte/garda-de-onoare/8.webp",
+    "w": 1600,
+    "h": 1200
+   }
+  ]
+ },
+ {
   "slug": "frig-industrial",
   "title": "Frig Industrial – Peugeot Boxer, branding HVAC Service",
   "client": "Frig Industrial",
