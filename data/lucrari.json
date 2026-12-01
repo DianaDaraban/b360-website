@@ -2042,5 +2042,376 @@
   "client": "Elegant Catering",
   "w": 1600,
   "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-34.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-35.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-36.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-37.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 900
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-38.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-39.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-40.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/tiriac-auto-41.webp",
+  "cat": "autoturisme",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/tiriac-auto-14.webp",
+  "cat": "autoutilitare",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/tiriac-auto-15.webp",
+  "cat": "autoutilitare",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/tiriac-auto-16.webp",
+  "cat": "autoutilitare",
+  "client": "Tiriac Auto",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/pattex-1.webp",
+  "cat": "autoturisme",
+  "client": "Pattex",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/pattex-2.webp",
+  "cat": "autoturisme",
+  "client": "Pattex",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/online-power-1.webp",
+  "cat": "autoturisme",
+  "client": "Online Power Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/online-power-2.webp",
+  "cat": "autoturisme",
+  "client": "Online Power Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/online-power-1.webp",
+  "cat": "autoutilitare",
+  "client": "Online Power Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/ac-events-1.webp",
+  "cat": "autoutilitare",
+  "client": "A&C Events",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/green-life-1.webp",
+  "cat": "autoturisme",
+  "client": "Green Life Construct",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/green-life-2.webp",
+  "cat": "autoturisme",
+  "client": "Green Life Construct",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/green-life-1.webp",
+  "cat": "autoutilitare",
+  "client": "Green Life Construct",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/speciale/green-life-1.webp",
+  "cat": "speciale",
+  "client": "Green Life Construct",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/androm-1.webp",
+  "cat": "autoturisme",
+  "client": "Androm Construcții",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/clearmoon-1.webp",
+  "cat": "autoutilitare",
+  "client": "Clearmoon",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/clearmoon-2.webp",
+  "cat": "autoutilitare",
+  "client": "Clearmoon",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/clearmoon-3.webp",
+  "cat": "autoutilitare",
+  "client": "Clearmoon",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/sos-auto-vulc-1.webp",
+  "cat": "autoutilitare",
+  "client": "S.O.S. Auto Vulc",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/sos-auto-vulc-2.webp",
+  "cat": "autoutilitare",
+  "client": "S.O.S. Auto Vulc",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hortensia-1.webp",
+  "cat": "autoturisme",
+  "client": "Hortensia Garden Center",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hortensia-2.webp",
+  "cat": "autoturisme",
+  "client": "Hortensia Garden Center",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hortensia-3.webp",
+  "cat": "autoturisme",
+  "client": "Hortensia Garden Center",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/hortensia-4.webp",
+  "cat": "autoturisme",
+  "client": "Hortensia Garden Center",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/mario-crew-1.webp",
+  "cat": "autoutilitare",
+  "client": "Mario Crew",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autocare/ubb-1.webp",
+  "cat": "autocare",
+  "client": "Universitatea Babeș-Bolyai",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autocare/ubb-2.webp",
+  "cat": "autocare",
+  "client": "Universitatea Babeș-Bolyai",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autocare/ubb-3.webp",
+  "cat": "autocare",
+  "client": "Universitatea Babeș-Bolyai",
+  "w": 1599,
+  "h": 899
+ },
+ {
+  "src": "/lucrari/autoutilitare/transfero-3.webp",
+  "cat": "autoutilitare",
+  "client": "Transfero",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/transfero-4.webp",
+  "cat": "autoutilitare",
+  "client": "Transfero",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autocare/transfero-1.webp",
+  "cat": "autocare",
+  "client": "Transfero",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/vitrine/godac-5.webp",
+  "cat": "vitrine",
+  "client": "Godac",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/vitrine/godac-6.webp",
+  "cat": "vitrine",
+  "client": "Godac",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/signalistica/adm-3.webp",
+  "cat": "signalistica",
+  "client": "ADM",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-4.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-5.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/kawasaki-6.webp",
+  "cat": "autoutilitare",
+  "client": "Kawasaki",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "src": "/lucrari/signalistica/kawasaki-1.webp",
+  "cat": "signalistica",
+  "client": "Kawasaki",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/speciale/optimal-1.webp",
+  "cat": "speciale",
+  "client": "Optimal Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/speciale/optimal-2.webp",
+  "cat": "speciale",
+  "client": "Optimal Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/speciale/optimal-3.webp",
+  "cat": "speciale",
+  "client": "Optimal Solutions",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoturisme/mtt-1.webp",
+  "cat": "autoturisme",
+  "client": "MTT",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/vulcanizare-mobila-1.webp",
+  "cat": "autoutilitare",
+  "client": "Vulcanizare Mobila",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/autoutilitare/vulcanizare-mobila-2.webp",
+  "cat": "autoutilitare",
+  "client": "Vulcanizare Mobila",
+  "w": 1600,
+  "h": 1200
+ },
+ {
+  "src": "/lucrari/stickere/snowboard-4.webp",
+  "cat": "stickere",
+  "client": "Snowboard-uri personalizate",
+  "w": 1200,
+  "h": 1600
+ },
+ {
+  "src": "/lucrari/stickere/snowboard-5.webp",
+  "cat": "stickere",
+  "client": "Snowboard-uri personalizate",
+  "w": 1200,
+  "h": 1600
  }
 ]
